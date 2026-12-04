@@ -22,3 +22,5 @@ For a complete map of San Diego's trolley system, there is a total of **62 stati
 * *Green Line*: 24 stations (15 unique, 9 shared)  
 * *Orange Line*: 17 stations (9 unique, 8 shared)  
 
+
+

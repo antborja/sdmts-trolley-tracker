@@ -1,0 +1,26 @@
+import pandas as pd
+
+# All dtypes will temporarily be strings until logic is finalized - AB
+trips = pd.read_csv(r"software\reference\mts_raw\trips.txt", index_col=False)
+stops = pd.read_csv(r"software\reference\mts_raw\stops.txt", index_col=False)
+stop_times = pd.read_csv(r"software\reference\mts_raw\stop_times.txt", index_col=False, low_memory=False)
+routes = pd.read_csv(r"software\reference\mts_raw\routes.txt", index_col=False)
+
+# All routes, in the order of Blue, Copper, Green, Orange
+lines = ['510', '535', '530', '520']
+names = ["blue", "copper", "green", "orange"]
+
+for i in range(0,4):
+    temp_trips = trips[trips['route_id']==lines[i]]
+    temp_trips = temp_trips[['route_id', 'trip_id']]
+
+    result1 = pd.merge(stop_times, temp_trips, on='trip_id', how='inner')
+    result1 = result1[['route_id', 'trip_id', 'stop_sequence', 'stop_id']]
+
+    stops['stop_id']=stops['stop_id'].astype(str)
+    result1['stop_id']=result1['stop_id'].astype(str)
+    result2 = pd.merge(result1, stops, on='stop_id', how='inner')
+    result2 = result2[['route_id', 'trip_id', 'stop_sequence', 'stop_id', 'stop_lat', 'stop_lon']]
+
+    
+    result2.to_csv(rf'software\reference\mts_processed\{names[i]}.csv', index=False)

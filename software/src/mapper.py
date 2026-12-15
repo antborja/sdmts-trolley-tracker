@@ -1,18 +1,27 @@
 import geo_math
 import pandas as pd
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 DEBUG = True
 
 def map_all_trolleys(entities: list[dict]):
+    log = pd.DataFrame(columns=['route', 'stop_id', 'stop_name', 'expected_arrival', 'actual_arrival'])
+
     for vehicle in entities:
         trip_id = vehicle['trip_id']
         lat = vehicle['lat']
         lon = vehicle['lon']
         route_id = vehicle['route_id']
 
-        closest_station(trip_id, lat, lon, route_id)
+        info = closest_station(trip_id, lat, lon, route_id)
 
-def closest_station(trip_id: int, lat: float, lon: float, route_id: int):
+        la_time = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%H:%M:%S")
+        log.loc[len(log)] = [info['stop_route'], info['station_id'], info['stop_name'], info['exp_arr'], la_time]
+        
+
+
+def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict:
     routes_df = pd.read_csv(r'software\reference\mts_processed\all_routes.csv', index_col=False)
     trips_df = routes_df[routes_df['trip_id']==trip_id]
     trolley_coord = [lat, lon]
@@ -25,4 +34,13 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int):
 
         if (d < 75):
             print(f"ROUTE {route_id} - Arrived at station: {stop_id} ({row.stop_name}), Expected {row.arrival_time}")
+            info = {
+                "stop_route": route_id,
+                "station_id": stop_id,
+                "stop_name": row.stop_name,
+                "exp_arr": row.arrival_time
+            }
+            return info
+
+        
 

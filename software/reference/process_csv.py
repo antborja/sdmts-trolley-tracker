@@ -21,7 +21,7 @@ for i in range(0,4):
     temp_trips = temp_trips[['route_id', 'trip_id']]
 
     result1 = pd.merge(stop_times, temp_trips, on='trip_id', how='inner')
-    result1 = result1[['route_id', 'trip_id', 'stop_sequence', 'stop_id', 'arrival_time']]
+    result1 = result1[['route_id', 'trip_id', 'stop_sequence', 'stop_id', 'arrival_time']] # Remove arrival_time after testing - AB
 
     stops['stop_id']=stops['stop_id'].astype(str)       # Temporary fix to dtype comparison issue during 
     result1['stop_id']=result1['stop_id'].astype(str)   # merge operation between result1 and stops

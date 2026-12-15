@@ -21,4 +21,4 @@ while(True):
     mapper.map_all_trolleys(entities)    
 
     print("-----------------------------------------")
-    time.sleep(15)
+    time.sleep(5)

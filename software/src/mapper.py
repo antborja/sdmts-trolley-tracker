@@ -10,16 +10,16 @@ def map_all_trolleys(entities: list[dict]):
         closest_station(trip_id, lat, lon)
 
 def closest_station(trip_id: int, lat: float, lon: float):
-    df = pd.read_csv(r'software\reference\mts_processed\all_routes.csv', index_col=False)
-    temp_df = df[df['trip_id']==trip_id]
+    routes_df = pd.read_csv(r'software\reference\mts_processed\all_routes.csv', index_col=False)
+    trips_df = routes_df[routes_df['trip_id']==trip_id]
+    trolley_coord = [lat, lon]
 
-    train_coord = [lat, lon]
-
-    for row in temp_df.itertuples():
+    # Each stop_id has a unique linear journey, thus the closest station will always be on that route
+    for row in trips_df.itertuples():
         stop_id = row.stop_id
         stop_coord = [row.stop_lat, row.stop_lon]
-        d = geo_math.calculate_distance_meters(train_coord, stop_coord)
+        d = geo_math.calculate_distance_meters(trolley_coord, stop_coord)     # calculation function returns d >= 0 always
 
-        if (d < 50):
+        if (d < 75):
             print(f"Arrived at station: {stop_id} ({row.stop_name})")
-        
+

@@ -14,9 +14,6 @@ def main():
         print("test_distance_calculation_meters() failed!")
     print(thin_bar)
 
-    
-
-
 def test_distance_calculation_meters(debug: bool) -> bool:
     coord1 = [32.87835015700379,-117.23181432176773]       # UCSD Central Campus (Google Maps)
     coord2 = [32.716414831290756,-117.15417350506618]      # City College (Google Maps)

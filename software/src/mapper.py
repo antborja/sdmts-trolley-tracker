@@ -24,5 +24,5 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int):
         d = geo_math.calculate_distance_meters(trolley_coord, stop_coord)     # calculation function returns d >= 0 always
 
         if (d < 75):
-            print(f"ROUTE {route_id} - Arrived at station: {stop_id} ({row.stop_name})")
+            print(f"ROUTE {route_id} - Arrived at station: {stop_id} ({row.stop_name}), Expected {row.arrival_time}")
 

@@ -27,8 +27,8 @@ for i in range(0,4):
     result1['stop_id']=result1['stop_id'].astype(str)   # merge operation between result1 and stops
 
     result2 = pd.merge(result1, stops, on='stop_id', how='inner')
-    result2 = result2[['route_id', 'trip_id', 'stop_sequence', 'stop_id', 'stop_lat', 'stop_lon']]
-    
+    result2 = result2[['route_id', 'trip_id', 'stop_sequence', 'stop_id', 'stop_lat', 'stop_lon', 'stop_name']]     # Remove 'stop_name'
+                                                                                                                    # eventually - AB 
     result2.to_csv(rf'software\reference\mts_processed\{names[i]}.csv', index=False)
 
     if (DEBUG): print(f"{names[i]} df shape: {result2.shape}")

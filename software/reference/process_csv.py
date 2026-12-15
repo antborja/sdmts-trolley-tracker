@@ -7,6 +7,7 @@ trips = pd.read_csv(r"software\reference\mts_raw\trips.txt", index_col=False)
 stops = pd.read_csv(r"software\reference\mts_raw\stops.txt", index_col=False)
 stop_times = pd.read_csv(r"software\reference\mts_raw\stop_times.txt", index_col=False, low_memory=False)
 routes = pd.read_csv(r"software\reference\mts_raw\routes.txt", index_col=False)
+combined_df =pd.DataFrame()
 
 # All routes, in the order of Blue, Copper, Green, Orange
 lines = ['510', '535', '530', '520']
@@ -31,3 +32,7 @@ for i in range(0,4):
     result2.to_csv(rf'software\reference\mts_processed\{names[i]}.csv', index=False)
 
     if (DEBUG): print(f"{names[i]} df shape: {result2.shape}")
+
+    combined_df = pd.concat([combined_df, result2], ignore_index=True)
+
+combined_df.to_csv(rf'software\reference\mts_processed\all_routes.csv', index=False)

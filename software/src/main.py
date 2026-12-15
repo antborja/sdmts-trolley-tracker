@@ -20,4 +20,5 @@ while(True):
 
     mapper.map_all_trolleys(entities)    
 
+    print("-----------------------------------------")
     time.sleep(5)

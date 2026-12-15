@@ -20,6 +20,6 @@ def closest_station(trip_id: int, lat: float, lon: float):
         stop_coord = [row.stop_lat, row.stop_lon]
         d = geo_math.calculate_distance_meters(train_coord, stop_coord)
 
-        if (d < 100):
-            print(f"Arrived at station: {stop_id}")
+        if (d < 50):
+            print(f"Arrived at station: {stop_id} ({row.stop_name})")
         

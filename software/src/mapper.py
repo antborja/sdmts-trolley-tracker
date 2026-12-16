@@ -27,19 +27,20 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict
     routes_df = pd.read_csv(r'software\reference\mts_processed\all_routes.csv', index_col=False)
     trips_df = routes_df[routes_df['trip_id']==trip_id]
     trolley_coord = [lat, lon]
-
-    print("Finding closest station...")
+    closest_stop_name = ""
+    closest_stop_distance = 1000000
 
     # Each stop_id has a unique linear journey, thus the closest station will always be on that route
     for row in trips_df.itertuples():
         stop_id = row.stop_id
         stop_coord = [row.stop_lat, row.stop_lon]
         d = geo_math.calculate_distance_meters(trolley_coord, stop_coord)     # calculation function returns d >= 0 always
+        
+        if (d < closest_stop_distance):
+            closest_stop_distance = d
+            closest_stop_name = row.stop_name
 
-        if (DEBUG):
-            print(f"train coord: {trolley_coord}\nstop_coord: {stop_coord}")
-            print(f"distance: {d}")
-        if (d < 75):
+        if (d < 120):
             print(f"ROUTE {route_id} - Arrived at station: {stop_id} ({row.stop_name}), Expected {row.arrival_time}")
             info = {
                 "stop_route": route_id,
@@ -49,11 +50,10 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict
             }
 
             print("Closest station found. Returning info.")
-            print(info)
             return info
-        else:
-            print("None found. returning info.")
-            return {}
+
+    print(f"None found. Closest stop: {closest_stop_name} ({closest_stop_distance}m)")
+    return {}
 
         
 

@@ -1,6 +1,6 @@
 from google.transit import gtfs_realtime_pb2
 
-DEBUG = False
+DEBUG = True
 
 def create_feed(raw_data: bytes) -> gtfs_realtime_pb2.FeedMessage:
     feed = gtfs_realtime_pb2.FeedMessage()

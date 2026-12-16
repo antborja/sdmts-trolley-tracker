@@ -8,6 +8,8 @@ DEBUG = True
 def map_all_trolleys(entities: list[dict]):
     log = pd.DataFrame(columns=['route', 'stop_id', 'stop_name', 'expected_arrival', 'actual_arrival'])
 
+    if (DEBUG): print("Mapping all trolleys...")
+
     for vehicle in entities:
         trip_id = vehicle['trip_id']
         lat = vehicle['lat']
@@ -28,6 +30,8 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict
     trips_df = routes_df[routes_df['trip_id']==trip_id]
     trolley_coord = [lat, lon]
 
+    print("Finding closest station...")
+
     # Each stop_id has a unique linear journey, thus the closest station will always be on that route
     for row in trips_df.itertuples():
         stop_id = row.stop_id
@@ -42,7 +46,12 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict
                 "stop_name": row.stop_name,
                 "exp_arr": row.arrival_time
             }
+
+            print("Closest station found. Returning info.")
             return info
+        else:
+            print("None found. returning info.")
+            return {}
 
         
 

@@ -18,8 +18,6 @@ def map_all_trolleys(entities: list[dict]):
 
         info = closest_station(trip_id, lat, lon, route_id)
 
-        if (DEBUG): print(info)
-
         la_time = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%H:%M:%S")
         # log.loc[len(log)] = [info['stop_route'], info['station_id'], info['stop_name'], info['exp_arr'], la_time]
         
@@ -38,6 +36,9 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict
         stop_coord = [row.stop_lat, row.stop_lon]
         d = geo_math.calculate_distance_meters(trolley_coord, stop_coord)     # calculation function returns d >= 0 always
 
+        if (DEBUG):
+            print(f"train coord: {trolley_coord}\nstop_coord: {stop_coord}")
+            print(f"distance: {d}")
         if (d < 75):
             print(f"ROUTE {route_id} - Arrived at station: {stop_id} ({row.stop_name}), Expected {row.arrival_time}")
             info = {
@@ -48,6 +49,7 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict
             }
 
             print("Closest station found. Returning info.")
+            print(info)
             return info
         else:
             print("None found. returning info.")

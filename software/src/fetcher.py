@@ -3,6 +3,8 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
+DEBUG = True
+
 GTFS_END = f"https://realtime.sdmts.com/api/api/gtfs_realtime/"
 ONEBUS_END = f"https://realtime.sdmts.com/api/api/where/"
 
@@ -12,8 +14,9 @@ def fetch_realtime_feed(key: str) -> bytes:
     retry_strategy = Retry(
         total=3,
         status_forcelist=[429, 500, 502, 503],
-        method_whitelist=["HEAD", "GET", "OPTIONS"]
     )
+
+    if (DEBUG): print("Fetching...")
 
     adapter = HTTPAdapter(max_retries=retry_strategy)
     http = requests.Session()
@@ -21,5 +24,7 @@ def fetch_realtime_feed(key: str) -> bytes:
     http.mount("http://", adapter)
 
     response = http.get(pb_url)
+
+    if (DEBUG): print("Fetching complete.")
     
     return response.content

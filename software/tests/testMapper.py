@@ -1,5 +1,6 @@
 from ..src import mapper
 import sys
+import pandas as pd
 
 sys.path.append("..")
 
@@ -12,9 +13,12 @@ def main():
     # Test case 1: Vehicle within stop location (arrived)
     if not test_inside_boundary(True):
         print("test_inside_boundary() failed!")
-    # Test case 2: Vehicle outside of stop location (departed)
+    # Test case 2: Vehicle outside of stop location (departed or far)
     if not test_outside_boundary(True):
         print("test_outside_boundary() failed!")
+    # Test case 3: Mapping all trolleys and writing to a csv
+    if not test_mapping_all(True):
+        print("test_mapping_all() failed!")
 
 # Tests for when a trolley is at a station
 def test_inside_boundary(debug: bool ) -> bool:
@@ -93,6 +97,64 @@ def test_inside_boundary(debug: bool ) -> bool:
     return True
 
 def test_outside_boundary(debug: bool) -> bool:
+    # TEST CASE 1: Vehicle somehow leaves the tracks and goes to LA
+    vehicle = {
+        "id": 1,
+        "route_id": 510, 
+        "trip_id": 19636122,
+        "lat": 34.16884611328297,      # North Hollywood Station coords
+        "lon": -118.37660978061474     # (Potential LA project?? Comment y or n down below)
+    }
+
+    info = mapper.closest_station(vehicle['trip_id'], vehicle['lat'], vehicle['lon'], vehicle['route_id'])
+
+    if info:
+        print(f"Vehicle {vehicle['id']}: Mapper returned info with data. Expected empty dict, received {info}")
+        return False
+
+    # TEST CASE 2: Vehicle in-between two close stations
+    vehicle = {
+        "id": 2,
+        "route_id": 510, 
+        "trip_id": 19636122,
+        "lat": 32.87631030405925,       # In-between UCSD Central Campus
+        "lon": -117.22978491044785      # and VA Medical Center
+    }
+
+    info = mapper.closest_station(vehicle['trip_id'], vehicle['lat'], vehicle['lon'], vehicle['route_id'])
+
+    if info:
+        print(f"Vehicle {vehicle['id']}: Mapper returned info with data. Expected empty dict, received {info}")
+        return False
+    return True
+
+def test_mapping_all(debug: bool) -> bool:
+    vehicle1 = {
+        "id": 1,
+        "route_id": 510, 
+        "trip_id": 19636122,
+        "lat": 32.87829122,     # UCSD Central Campus
+        "lon": -117.23184702    # coordinates
+    }
+    vehicle2 = {
+        "id": 2,
+        "route_id": 510, 
+        "trip_id": 19635533,
+        "lat": 32.754697,       # Old Town Station
+        "lon": -117.19954799    # coordinates
+    }
+    vehicle3 = {
+        "id": 3,
+        "route_id": 510, 
+        "trip_id": 19636122,
+        "lat": 32.87631030405925,       # In-between UCSD Central Campus
+        "lon": -117.22978491044785      # and VA Medical Center
+    }
+
+    trolleys = [vehicle1, vehicle2, vehicle3]
+
+    mapper.map_all_trolleys(trolleys)
+
     return True
 
 

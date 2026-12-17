@@ -14,7 +14,7 @@ The SDMTS Trolley Tracker Board is an in-progress PCB design that tracks the sta
 
 The objective is to create a PCB board that connects to the OneBusAway RESTful API, runs computations to determine the proximity of each trolley to nearby stations, and illuminates a station's LED (located on the board) once a trolley is within a 100m radius of the station.
 
-## I. The Live Data
+## I. The Live Data (Python)
 
 The MTS uses the OneBusAway RESTful API ([documentation](https://www.sdmts.com/business-center/app-developers/real-time-data)) which distributes GTFS Realtime information. Although there are two endpoints for information, this project primarily uses the GTFS Realtime endpoint for vehicle locations. Additionally, there is static information which is used as a reference for routes, trip IDs, stop IDs, and stop coordinates.
 
@@ -50,6 +50,17 @@ For the purposes of the trolley tracker, the most important data is the 'trip_id
 
 Conveniently, each trip ID has all the stops that the trolley will eventually travel to. Thus, instead of finding which station is closest out of *every* station, the program only needs to search through all the stations assigned to that unique trip.
 
+Inconveniently, the API is inconsistent in updating the positions of each trolley. In other words, it is possible for a trolley to "pass" a station, even if the program fetches every 10 seconds. This is the most apparent bottleneck of handling data using the GTFS Realtime endpoint. 
+Using the OneBusAway endpoint requires individually fetching data for each trolley, which is why, as far as I know (A. Borja), the GTFS realtime endpoint is still faster.
+
 ### b. Mapping the Trolleys
 
-The program iterates through each trolley entity, 
+The program iterates through each trolley entity, finds the closest station, and creates a dictionary which contains every station that currently has a trolley at its location. As of 12/16/2026, this is the extent of how the program handles live data.
+
+### c. Moving Forward
+
+The program should be hosted on a server, which will send data in JSON format to an ESP32. The data should give instructions to turn an LED on or off.
+
+## II. The ESP32
+
+

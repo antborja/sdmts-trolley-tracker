@@ -44,7 +44,7 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict
             closest_stop_name = row.stop_name
             closest_stop_id = row.stop_id
 
-        if (d < 120):
+        if (d < 200):
             print(f"ROUTE {route_id} - Arrived at station: {row.stop_name} ({row.stop_id}), Expected {row.arrival_time}")
             info = {
                 "stop_route": route_id,
@@ -53,7 +53,7 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict
                 "exp_arr": row.arrival_time
             }
 
-            return info
+        return info
 
     print(f"ROUTE {route_id} - None found. Closest stop: {closest_stop_name} ({closest_stop_id}), {closest_stop_distance}m")
     return {}

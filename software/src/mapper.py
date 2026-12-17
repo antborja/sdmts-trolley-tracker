@@ -53,7 +53,7 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict
                 "exp_arr": row.arrival_time
             }
 
-        return info
+            return info
 
     print(f"ROUTE {route_id} - None found. Closest stop: {closest_stop_name} ({closest_stop_id}), {closest_stop_distance}m")
     return {}

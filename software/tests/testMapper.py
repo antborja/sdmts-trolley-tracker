@@ -67,7 +67,7 @@ def test_inside_boundary(debug: bool ) -> bool:
 
     # TEST CASE 3: Vehicle somewhere within the station, but not directly on top
     vehicle = {
-        "id": 2,
+        "id": 3,
         "route_id": 510, 
         "trip_id": 19635533,
         "lat": 32.755380417600264,      # Somewhere at the edge of the 

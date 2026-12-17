@@ -19,7 +19,7 @@ def map_all_trolleys(entities: list[dict]):
         info = closest_station(trip_id, lat, lon, route_id)
 
         la_time = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%H:%M:%S")
-        # log.loc[len(log)] = [info['stop_route'], info['station_id'], info['stop_name'], info['exp_arr'], la_time]
+        if (info): log.loc[len(log)] = [info['stop_route'], info['station_id'], info['stop_name'], info['exp_arr'], la_time]
         
 
 

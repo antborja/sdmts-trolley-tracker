@@ -3,7 +3,7 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-DEBUG = False
+DEBUG = True
 
 GTFS_END = f"https://realtime.sdmts.com/api/api/gtfs_realtime/"
 ONEBUS_END = f"https://realtime.sdmts.com/api/api/where/"

@@ -20,7 +20,7 @@ The MTS uses the OneBusAway RESTful API ([documentation](https://www.sdmts.com/b
 
 ### a. The Trolley Entities (Live Positions)
 
-Each vehicle in the MTS agency is organized using Protobuf in the following format:
+Each vehicle in the MTS agency is organized into "entities" using Protobuf in the following format:
 
 ```
 entity {
@@ -49,3 +49,7 @@ For the purposes of the trolley tracker, the most important data is the 'trip_id
 * Each trolley has a latitude and longitude, which can be compared to the static CSVs which has the coordinates of each stop
 
 Conveniently, each trip ID has all the stops that the trolley will eventually travel to. Thus, instead of finding which station is closest out of *every* station, the program only needs to search through all the stations assigned to that unique trip.
+
+### b. Mapping the Trolleys
+
+The program iterates through each trolley entity, 

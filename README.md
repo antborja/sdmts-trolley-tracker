@@ -5,9 +5,10 @@ The SDMTS Trolley Tracker Board is an in-progress PCB design that tracks the sta
 ## Quick Overview
 
 * **Author:** A. Borja
-* **Start Date:** September 15, 2026
-* **Software:** Altium Designer, VS Code, GitHub
-* **Languages:** TBD
+* **Start Date:** December 10, 2026
+* **Software:** Altium Designer, KiCad, VS Code, Git
+* **Languages:** Python, Arduino
+* **Data Formats:** Protobuf, JSON
 
 ### Objective
 

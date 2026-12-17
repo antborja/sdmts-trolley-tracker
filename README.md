@@ -14,7 +14,38 @@ The SDMTS Trolley Tracker Board is an in-progress PCB design that tracks the sta
 
 The objective is to create a PCB board that connects to the OneBusAway RESTful API, runs computations to determine the proximity of each trolley to nearby stations, and illuminates a station's LED (located on the board) once a trolley is within a 100m radius of the station.
 
-## I. The API
+## I. The Live Data
 
-The MTS uses the OneBusAway RESTful API ([documentation](https://www.sdmts.com/business-center/app-developers/real-time-data)) which distributes GTFS Realtime information. Although there are two endpoints for information, this project primarily uses the GTFS Realtime endpoint for vehicle locations. 
+The MTS uses the OneBusAway RESTful API ([documentation](https://www.sdmts.com/business-center/app-developers/real-time-data)) which distributes GTFS Realtime information. Although there are two endpoints for information, this project primarily uses the GTFS Realtime endpoint for vehicle locations. Additionally, there is static information which is used as a reference for routes, trip IDs, stop IDs, and stop coordinates.
 
+### a. The Trolley Entities (Live Positions)
+
+Each vehicle in the MTS agency is organized using Protobuf in the following format:
+
+```
+entity {
+  id: "123"
+  vehicle {
+    trip {
+      trip_id: "12345678"
+      route_id: "123"
+    }
+    position {
+      latitude: 34.14139141422828 
+      longitude: -118.34978965429775
+    }
+    timestamp: 1797478471
+    vehicle {
+      id: "123"
+    }
+  }
+}
+```
+
+For the purposes of the trolley tracker, the most important data is the 'trip_id', 'route_id', 'latitude', and 'longitude':
+
+* Each route ID is a known MTS route (e.g. Blue, Green, Orange, etc). 
+* Each trip ID is a *unique* journey for a trolley along a certain route. According to the MTS website, a trip is defined as "a sequence of stops on a route served sequentially from the starting terminal to the end terminal."
+* Each trolley has a latitude and longitude, which can be compared to the static CSVs which has the coordinates of each stop
+
+Conveniently, each trip ID has all the stops that the trolley will eventually travel to. Thus, instead of finding which station is closest out of *every* station, the program only needs to search through all the stations assigned to that unique trip.

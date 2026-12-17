@@ -13,3 +13,8 @@ The SDMTS Trolley Tracker Board is an in-progress PCB design that tracks the sta
 ### Objective
 
 The objective is to create a PCB board that connects to the OneBusAway RESTful API, runs computations to determine the proximity of each trolley to nearby stations, and illuminates a station's LED (located on the board) once a trolley is within a 100m radius of the station.
+
+## I. The API
+
+The MTS uses the OneBusAway RESTful API ([documentation](https://www.sdmts.com/business-center/app-developers/real-time-data)) which distributes GTFS Realtime information. Although there are two endpoints for information, this project primarily uses the GTFS Realtime endpoint for vehicle locations. 
+

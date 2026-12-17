@@ -1558,3 +1558,467 @@ route,stop_id,stop_name,expected_arrival,actual_arrival
 530,75081,County Center/Little Italy Station,17:59:00,18:05:28
 530,75028,Amaya Drive Station,18:03:00,18:05:28
 530,75047,Fashion Valley Station,17:58:00,18:05:28
+510,75087,Civic Center Station,18:17:00,18:17:36
+510,75008,Palomar Street Station,18:16:00,18:17:36
+510,75007,Palm Avenue Station,18:15:00,18:17:37
+510,75011,H Street Station,18:17:00,18:17:37
+510,75003,Beyer Blvd Station,18:14:00,18:17:37
+510,75087,Civic Center Station,18:11:00,18:17:37
+520,75073,32nd/Commercial St Station,18:17:00,18:17:37
+520,75040,Massachusetts Ave Station,18:16:00,18:17:37
+520,75071,47th Street Station,18:15:00,18:17:37
+530,75046,Fashion Valley Station,18:16:00,18:17:37
+530,75029,Amaya Drive Station,18:11:00,18:17:37
+530,75060,Union Grantville Station,18:11:00,18:17:37
+535,75023,Gillespie Field Station,18:16:00,18:17:38
+535,75022,Gillespie Field Station,18:16:00,18:17:38
+510,75087,Civic Center Station,18:17:00,18:17:46
+510,75008,Palomar Street Station,18:16:00,18:17:46
+510,75007,Palm Avenue Station,18:15:00,18:17:46
+510,75011,H Street Station,18:17:00,18:17:47
+510,75003,Beyer Blvd Station,18:14:00,18:17:47
+510,75087,Civic Center Station,18:11:00,18:17:47
+520,75073,32nd/Commercial St Station,18:17:00,18:17:47
+520,75040,Massachusetts Ave Station,18:16:00,18:17:47
+520,75071,47th Street Station,18:15:00,18:17:47
+530,75046,Fashion Valley Station,18:16:00,18:17:47
+530,75029,Amaya Drive Station,18:11:00,18:17:47
+530,75060,Union Grantville Station,18:11:00,18:17:47
+535,75023,Gillespie Field Station,18:16:00,18:17:47
+535,75022,Gillespie Field Station,18:16:00,18:17:47
+510,75087,Civic Center Station,18:17:00,18:17:56
+510,75008,Palomar Street Station,18:16:00,18:17:56
+510,75007,Palm Avenue Station,18:15:00,18:17:56
+510,75011,H Street Station,18:17:00,18:17:56
+510,75003,Beyer Blvd Station,18:14:00,18:17:56
+510,75087,Civic Center Station,18:11:00,18:17:56
+520,75073,32nd/Commercial St Station,18:17:00,18:17:57
+520,75040,Massachusetts Ave Station,18:16:00,18:17:57
+520,75071,47th Street Station,18:15:00,18:17:57
+530,75046,Fashion Valley Station,18:16:00,18:17:57
+530,75029,Amaya Drive Station,18:11:00,18:17:57
+530,75060,Union Grantville Station,18:11:00,18:17:57
+535,75023,Gillespie Field Station,18:16:00,18:17:57
+535,75022,Gillespie Field Station,18:16:00,18:17:57
+510,75087,Civic Center Station,18:17:00,18:18:06
+510,75008,Palomar Street Station,18:16:00,18:18:06
+510,75007,Palm Avenue Station,18:15:00,18:18:06
+510,75011,H Street Station,18:17:00,18:18:06
+510,75003,Beyer Blvd Station,18:14:00,18:18:06
+510,75087,Civic Center Station,18:11:00,18:18:06
+520,75073,32nd/Commercial St Station,18:17:00,18:18:06
+520,75040,Massachusetts Ave Station,18:16:00,18:18:06
+520,75071,47th Street Station,18:15:00,18:18:07
+530,75046,Fashion Valley Station,18:16:00,18:18:07
+530,75029,Amaya Drive Station,18:11:00,18:18:07
+530,75060,Union Grantville Station,18:11:00,18:18:07
+535,75023,Gillespie Field Station,18:16:00,18:18:07
+535,75022,Gillespie Field Station,18:16:00,18:18:07
+510,75087,Civic Center Station,18:17:00,18:18:16
+510,75008,Palomar Street Station,18:16:00,18:18:16
+510,75007,Palm Avenue Station,18:15:00,18:18:16
+510,75011,H Street Station,18:17:00,18:18:16
+510,75003,Beyer Blvd Station,18:14:00,18:18:16
+510,75087,Civic Center Station,18:11:00,18:18:16
+520,75073,32nd/Commercial St Station,18:17:00,18:18:16
+520,75040,Massachusetts Ave Station,18:16:00,18:18:16
+520,75071,47th Street Station,18:15:00,18:18:16
+530,75046,Fashion Valley Station,18:16:00,18:18:17
+530,75029,Amaya Drive Station,18:11:00,18:18:17
+530,75060,Union Grantville Station,18:11:00,18:18:17
+535,75023,Gillespie Field Station,18:16:00,18:18:17
+535,75022,Gillespie Field Station,18:16:00,18:18:17
+510,75087,Civic Center Station,18:17:00,18:18:26
+510,75008,Palomar Street Station,18:16:00,18:18:26
+510,75007,Palm Avenue Station,18:15:00,18:18:26
+510,75011,H Street Station,18:17:00,18:18:26
+510,75003,Beyer Blvd Station,18:14:00,18:18:26
+510,75087,Civic Center Station,18:11:00,18:18:26
+520,75073,32nd/Commercial St Station,18:17:00,18:18:26
+520,75040,Massachusetts Ave Station,18:16:00,18:18:26
+520,75071,47th Street Station,18:15:00,18:18:26
+530,75046,Fashion Valley Station,18:16:00,18:18:26
+530,75029,Amaya Drive Station,18:11:00,18:18:26
+530,75060,Union Grantville Station,18:11:00,18:18:27
+535,75023,Gillespie Field Station,18:16:00,18:18:27
+535,75022,Gillespie Field Station,18:16:00,18:18:27
+510,75087,Civic Center Station,18:17:00,18:18:35
+510,75008,Palomar Street Station,18:16:00,18:18:35
+510,75007,Palm Avenue Station,18:15:00,18:18:35
+510,75011,H Street Station,18:17:00,18:18:36
+510,75003,Beyer Blvd Station,18:14:00,18:18:36
+510,75087,Civic Center Station,18:11:00,18:18:36
+520,75073,32nd/Commercial St Station,18:17:00,18:18:36
+520,75040,Massachusetts Ave Station,18:16:00,18:18:36
+520,75071,47th Street Station,18:15:00,18:18:36
+530,75046,Fashion Valley Station,18:16:00,18:18:36
+530,75029,Amaya Drive Station,18:11:00,18:18:36
+530,75060,Union Grantville Station,18:11:00,18:18:36
+535,75023,Gillespie Field Station,18:16:00,18:18:36
+535,75022,Gillespie Field Station,18:16:00,18:18:36
+510,75005,Iris Avenue Station,18:18:00,18:18:45
+510,75014,24th Street Station,18:19:00,18:18:45
+510,75003,Beyer Blvd Station,18:14:00,18:18:45
+510,75087,Civic Center Station,18:11:00,18:18:45
+520,75030,Grossmont Station,18:14:00,18:18:46
+520,75089,Fifth Avenue Station,18:18:00,18:18:46
+530,75048,Hazard Center Station,18:15:00,18:18:46
+530,75061,Union Grantville Station,18:18:00,18:18:46
+530,75029,Amaya Drive Station,18:11:00,18:18:46
+530,75028,Amaya Drive Station,18:18:00,18:18:46
+535,75022,Gillespie Field Station,18:16:00,18:18:46
+510,75005,Iris Avenue Station,18:18:00,18:18:55
+510,75014,24th Street Station,18:19:00,18:18:55
+510,75003,Beyer Blvd Station,18:14:00,18:18:55
+510,75087,Civic Center Station,18:11:00,18:18:55
+520,75030,Grossmont Station,18:14:00,18:18:55
+520,75089,Fifth Avenue Station,18:18:00,18:18:55
+530,75048,Hazard Center Station,18:15:00,18:18:55
+530,75061,Union Grantville Station,18:18:00,18:18:56
+530,75029,Amaya Drive Station,18:11:00,18:18:56
+530,75028,Amaya Drive Station,18:18:00,18:18:56
+535,75022,Gillespie Field Station,18:16:00,18:18:56
+510,75005,Iris Avenue Station,18:18:00,18:19:05
+510,75014,24th Street Station,18:19:00,18:19:05
+510,75003,Beyer Blvd Station,18:14:00,18:19:05
+510,75087,Civic Center Station,18:11:00,18:19:05
+520,75030,Grossmont Station,18:14:00,18:19:05
+520,75089,Fifth Avenue Station,18:18:00,18:19:05
+530,75048,Hazard Center Station,18:15:00,18:19:05
+530,75061,Union Grantville Station,18:18:00,18:19:05
+530,75029,Amaya Drive Station,18:11:00,18:19:05
+530,75028,Amaya Drive Station,18:18:00,18:19:05
+535,75022,Gillespie Field Station,18:16:00,18:19:06
+510,75005,Iris Avenue Station,18:18:00,18:19:14
+510,75014,24th Street Station,18:19:00,18:19:14
+510,75003,Beyer Blvd Station,18:14:00,18:19:15
+510,75087,Civic Center Station,18:11:00,18:19:15
+520,75030,Grossmont Station,18:14:00,18:19:15
+520,75089,Fifth Avenue Station,18:18:00,18:19:15
+530,75048,Hazard Center Station,18:15:00,18:19:15
+530,75061,Union Grantville Station,18:18:00,18:19:15
+530,75029,Amaya Drive Station,18:11:00,18:19:15
+530,75028,Amaya Drive Station,18:18:00,18:19:15
+535,75022,Gillespie Field Station,18:16:00,18:19:15
+510,75005,Iris Avenue Station,18:18:00,18:19:24
+510,75014,24th Street Station,18:19:00,18:19:24
+510,75003,Beyer Blvd Station,18:14:00,18:19:24
+510,75087,Civic Center Station,18:11:00,18:19:24
+520,75030,Grossmont Station,18:14:00,18:19:24
+520,75089,Fifth Avenue Station,18:18:00,18:19:25
+530,75048,Hazard Center Station,18:15:00,18:19:25
+530,75061,Union Grantville Station,18:18:00,18:19:25
+530,75029,Amaya Drive Station,18:11:00,18:19:25
+530,75028,Amaya Drive Station,18:18:00,18:19:25
+535,75022,Gillespie Field Station,18:16:00,18:19:25
+510,75005,Iris Avenue Station,18:18:00,18:19:34
+510,75014,24th Street Station,18:19:00,18:19:34
+510,75003,Beyer Blvd Station,18:14:00,18:19:34
+510,75087,Civic Center Station,18:11:00,18:19:34
+520,75030,Grossmont Station,18:14:00,18:19:34
+520,75089,Fifth Avenue Station,18:18:00,18:19:34
+530,75048,Hazard Center Station,18:15:00,18:19:34
+530,75061,Union Grantville Station,18:18:00,18:19:35
+530,75029,Amaya Drive Station,18:11:00,18:19:35
+530,75028,Amaya Drive Station,18:18:00,18:19:35
+535,75022,Gillespie Field Station,18:16:00,18:19:35
+510,75005,Iris Avenue Station,18:18:00,18:19:44
+510,75014,24th Street Station,18:19:00,18:19:44
+510,75003,Beyer Blvd Station,18:14:00,18:19:44
+520,75030,Grossmont Station,18:14:00,18:19:44
+520,75089,Fifth Avenue Station,18:18:00,18:19:44
+530,75048,Hazard Center Station,18:15:00,18:19:44
+530,75061,Union Grantville Station,18:18:00,18:19:44
+530,75028,Amaya Drive Station,18:18:00,18:19:44
+535,75022,Gillespie Field Station,18:16:00,18:19:44
+510,75005,Iris Avenue Station,18:18:00,18:19:53
+510,75014,24th Street Station,18:19:00,18:19:53
+510,75003,Beyer Blvd Station,18:14:00,18:19:53
+520,75030,Grossmont Station,18:14:00,18:19:53
+520,75089,Fifth Avenue Station,18:18:00,18:19:54
+530,75048,Hazard Center Station,18:15:00,18:19:54
+530,75061,Union Grantville Station,18:18:00,18:19:54
+530,75028,Amaya Drive Station,18:18:00,18:19:54
+535,75022,Gillespie Field Station,18:16:00,18:19:54
+510,75005,Iris Avenue Station,18:18:00,18:20:03
+510,75014,24th Street Station,18:19:00,18:20:03
+510,75003,Beyer Blvd Station,18:14:00,18:20:03
+520,75030,Grossmont Station,18:14:00,18:20:03
+520,75089,Fifth Avenue Station,18:18:00,18:20:03
+530,75048,Hazard Center Station,18:15:00,18:20:03
+530,75061,Union Grantville Station,18:18:00,18:20:04
+530,75028,Amaya Drive Station,18:18:00,18:20:04
+535,75022,Gillespie Field Station,18:16:00,18:20:04
+510,75005,Iris Avenue Station,18:18:00,18:20:13
+510,75014,24th Street Station,18:19:00,18:20:13
+510,75003,Beyer Blvd Station,18:14:00,18:20:13
+520,75030,Grossmont Station,18:14:00,18:20:13
+520,75089,Fifth Avenue Station,18:18:00,18:20:13
+530,75048,Hazard Center Station,18:15:00,18:20:13
+530,75061,Union Grantville Station,18:18:00,18:20:13
+530,75028,Amaya Drive Station,18:18:00,18:20:13
+535,75022,Gillespie Field Station,18:16:00,18:20:13
+510,75005,Iris Avenue Station,18:18:00,18:20:22
+510,75014,24th Street Station,18:19:00,18:20:22
+510,75003,Beyer Blvd Station,18:14:00,18:20:22
+520,75030,Grossmont Station,18:14:00,18:20:22
+520,75089,Fifth Avenue Station,18:18:00,18:20:23
+530,75048,Hazard Center Station,18:15:00,18:20:23
+530,75061,Union Grantville Station,18:18:00,18:20:23
+530,75028,Amaya Drive Station,18:18:00,18:20:23
+535,75022,Gillespie Field Station,18:16:00,18:20:23
+510,75005,Iris Avenue Station,18:18:00,18:20:32
+510,75014,24th Street Station,18:19:00,18:20:32
+510,75003,Beyer Blvd Station,18:14:00,18:20:32
+520,75030,Grossmont Station,18:14:00,18:20:32
+520,75089,Fifth Avenue Station,18:18:00,18:20:32
+530,75048,Hazard Center Station,18:15:00,18:20:32
+530,75061,Union Grantville Station,18:18:00,18:20:32
+530,75028,Amaya Drive Station,18:18:00,18:20:32
+535,75022,Gillespie Field Station,18:16:00,18:20:33
+510,75005,Iris Avenue Station,18:18:00,18:20:41
+510,75014,24th Street Station,18:19:00,18:20:41
+510,75003,Beyer Blvd Station,18:14:00,18:20:41
+520,75030,Grossmont Station,18:14:00,18:20:42
+520,75089,Fifth Avenue Station,18:18:00,18:20:42
+530,75048,Hazard Center Station,18:15:00,18:20:42
+530,75061,Union Grantville Station,18:18:00,18:20:42
+530,75028,Amaya Drive Station,18:18:00,18:20:42
+535,75022,Gillespie Field Station,18:16:00,18:20:42
+510,75083,Santa Fe Depot,18:22:00,18:20:51
+510,77774,Balboa Avenue Station,18:19:00,18:20:51
+510,75009,Palomar Street Station,18:21:00,18:20:51
+510,75003,Beyer Blvd Station,18:14:00,18:20:51
+520,75029,Amaya Drive Station,18:16:00,18:20:51
+520,75090,City College Station,18:17:00,18:20:51
+520,75091,City College Station,18:20:00,18:20:51
+520,75072,32nd/Commercial St Station,18:19:00,18:20:52
+530,75058,Mission San Diego Station,18:20:00,18:20:52
+530,75045,Morena/Linda Vista Station,18:19:00,18:20:52
+530,75031,Grossmont Station,18:20:00,18:20:52
+535,75022,Gillespie Field Station,18:16:00,18:20:52
+510,75083,Santa Fe Depot,18:22:00,18:21:01
+510,77774,Balboa Avenue Station,18:19:00,18:21:01
+510,75009,Palomar Street Station,18:21:00,18:21:01
+510,75003,Beyer Blvd Station,18:14:00,18:21:01
+520,75029,Amaya Drive Station,18:16:00,18:21:01
+520,75090,City College Station,18:17:00,18:21:01
+520,75091,City College Station,18:20:00,18:21:01
+520,75072,32nd/Commercial St Station,18:19:00,18:21:01
+530,75058,Mission San Diego Station,18:20:00,18:21:01
+530,75045,Morena/Linda Vista Station,18:19:00,18:21:01
+530,75031,Grossmont Station,18:20:00,18:21:02
+535,75022,Gillespie Field Station,18:16:00,18:21:02
+510,75083,Santa Fe Depot,18:22:00,18:21:10
+510,77774,Balboa Avenue Station,18:19:00,18:21:11
+510,75009,Palomar Street Station,18:21:00,18:21:11
+510,75003,Beyer Blvd Station,18:14:00,18:21:11
+520,75029,Amaya Drive Station,18:16:00,18:21:11
+520,75090,City College Station,18:17:00,18:21:11
+520,75091,City College Station,18:20:00,18:21:11
+520,75072,32nd/Commercial St Station,18:19:00,18:21:11
+530,75058,Mission San Diego Station,18:20:00,18:21:11
+530,75045,Morena/Linda Vista Station,18:19:00,18:21:11
+530,75031,Grossmont Station,18:20:00,18:21:11
+535,75022,Gillespie Field Station,18:16:00,18:21:11
+510,75083,Santa Fe Depot,18:22:00,18:21:20
+510,77774,Balboa Avenue Station,18:19:00,18:21:20
+510,75009,Palomar Street Station,18:21:00,18:21:20
+510,75003,Beyer Blvd Station,18:14:00,18:21:20
+520,75029,Amaya Drive Station,18:16:00,18:21:21
+520,75090,City College Station,18:17:00,18:21:21
+520,75091,City College Station,18:20:00,18:21:21
+520,75072,32nd/Commercial St Station,18:19:00,18:21:21
+530,75058,Mission San Diego Station,18:20:00,18:21:21
+530,75045,Morena/Linda Vista Station,18:19:00,18:21:21
+530,75031,Grossmont Station,18:20:00,18:21:21
+535,75022,Gillespie Field Station,18:16:00,18:21:21
+510,75083,Santa Fe Depot,18:22:00,18:21:30
+510,77774,Balboa Avenue Station,18:19:00,18:21:30
+510,75009,Palomar Street Station,18:21:00,18:21:30
+510,75003,Beyer Blvd Station,18:14:00,18:21:30
+520,75029,Amaya Drive Station,18:16:00,18:21:30
+520,75090,City College Station,18:17:00,18:21:30
+520,75091,City College Station,18:20:00,18:21:31
+520,75072,32nd/Commercial St Station,18:19:00,18:21:31
+530,75058,Mission San Diego Station,18:20:00,18:21:31
+530,75045,Morena/Linda Vista Station,18:19:00,18:21:31
+530,75031,Grossmont Station,18:20:00,18:21:31
+535,75022,Gillespie Field Station,18:16:00,18:21:31
+510,75083,Santa Fe Depot,18:22:00,18:21:40
+510,77774,Balboa Avenue Station,18:19:00,18:21:40
+510,75009,Palomar Street Station,18:21:00,18:21:40
+520,75029,Amaya Drive Station,18:16:00,18:21:40
+520,75090,City College Station,18:17:00,18:21:40
+520,75091,City College Station,18:20:00,18:21:40
+520,75072,32nd/Commercial St Station,18:19:00,18:21:40
+530,75058,Mission San Diego Station,18:20:00,18:21:40
+530,75045,Morena/Linda Vista Station,18:19:00,18:21:40
+530,75031,Grossmont Station,18:20:00,18:21:40
+510,75083,Santa Fe Depot,18:22:00,18:21:49
+510,77774,Balboa Avenue Station,18:19:00,18:21:50
+510,75009,Palomar Street Station,18:21:00,18:21:50
+520,75029,Amaya Drive Station,18:16:00,18:21:50
+520,75090,City College Station,18:17:00,18:21:50
+520,75091,City College Station,18:20:00,18:21:50
+520,75072,32nd/Commercial St Station,18:19:00,18:21:50
+530,75058,Mission San Diego Station,18:20:00,18:21:50
+530,75045,Morena/Linda Vista Station,18:19:00,18:21:50
+530,75031,Grossmont Station,18:20:00,18:21:50
+510,75083,Santa Fe Depot,18:22:00,18:21:59
+510,77774,Balboa Avenue Station,18:19:00,18:21:59
+510,75009,Palomar Street Station,18:21:00,18:21:59
+520,75029,Amaya Drive Station,18:16:00,18:21:59
+520,75090,City College Station,18:17:00,18:22:00
+520,75091,City College Station,18:20:00,18:22:00
+520,75072,32nd/Commercial St Station,18:19:00,18:22:00
+530,75058,Mission San Diego Station,18:20:00,18:22:00
+530,75045,Morena/Linda Vista Station,18:19:00,18:22:00
+530,75031,Grossmont Station,18:20:00,18:22:00
+510,75083,Santa Fe Depot,18:22:00,18:22:09
+510,77774,Balboa Avenue Station,18:19:00,18:22:09
+510,75009,Palomar Street Station,18:21:00,18:22:09
+520,75029,Amaya Drive Station,18:16:00,18:22:09
+520,75090,City College Station,18:17:00,18:22:09
+520,75091,City College Station,18:20:00,18:22:09
+520,75072,32nd/Commercial St Station,18:19:00,18:22:09
+530,75058,Mission San Diego Station,18:20:00,18:22:09
+530,75045,Morena/Linda Vista Station,18:19:00,18:22:09
+530,75031,Grossmont Station,18:20:00,18:22:10
+510,75083,Santa Fe Depot,18:22:00,18:22:18
+510,77774,Balboa Avenue Station,18:19:00,18:22:18
+510,75009,Palomar Street Station,18:21:00,18:22:19
+520,75029,Amaya Drive Station,18:16:00,18:22:19
+520,75090,City College Station,18:17:00,18:22:19
+520,75091,City College Station,18:20:00,18:22:19
+520,75072,32nd/Commercial St Station,18:19:00,18:22:19
+530,75058,Mission San Diego Station,18:20:00,18:22:19
+530,75045,Morena/Linda Vista Station,18:19:00,18:22:19
+530,75031,Grossmont Station,18:20:00,18:22:19
+510,75083,Santa Fe Depot,18:22:00,18:22:28
+510,77774,Balboa Avenue Station,18:19:00,18:22:28
+510,75009,Palomar Street Station,18:21:00,18:22:28
+520,75029,Amaya Drive Station,18:16:00,18:22:28
+520,75090,City College Station,18:17:00,18:22:28
+520,75091,City College Station,18:20:00,18:22:28
+520,75072,32nd/Commercial St Station,18:19:00,18:22:28
+530,75058,Mission San Diego Station,18:20:00,18:22:29
+530,75045,Morena/Linda Vista Station,18:19:00,18:22:29
+530,75031,Grossmont Station,18:20:00,18:22:29
+510,75083,Santa Fe Depot,18:22:00,18:22:37
+510,77774,Balboa Avenue Station,18:19:00,18:22:38
+510,75009,Palomar Street Station,18:21:00,18:22:38
+520,75029,Amaya Drive Station,18:16:00,18:22:38
+520,75090,City College Station,18:17:00,18:22:38
+520,75091,City College Station,18:20:00,18:22:38
+520,75072,32nd/Commercial St Station,18:19:00,18:22:38
+530,75058,Mission San Diego Station,18:20:00,18:22:38
+530,75045,Morena/Linda Vista Station,18:19:00,18:22:38
+530,75031,Grossmont Station,18:20:00,18:22:38
+520,75029,Amaya Drive Station,18:16:00,18:22:48
+520,75036,Spring Street Station,18:23:00,18:22:48
+520,75088,Fifth Avenue Station,18:19:00,18:22:48
+520,75029,Amaya Drive Station,18:16:00,18:22:57
+520,75036,Spring Street Station,18:23:00,18:22:57
+520,75088,Fifth Avenue Station,18:19:00,18:22:58
+520,75029,Amaya Drive Station,18:16:00,18:23:07
+520,75036,Spring Street Station,18:23:00,18:23:07
+520,75088,Fifth Avenue Station,18:19:00,18:23:07
+520,75029,Amaya Drive Station,18:16:00,18:23:17
+520,75036,Spring Street Station,18:23:00,18:23:17
+520,75088,Fifth Avenue Station,18:19:00,18:23:17
+520,75029,Amaya Drive Station,18:16:00,18:23:26
+520,75036,Spring Street Station,18:23:00,18:23:26
+520,75089,Fifth Avenue Station,18:33:00,18:23:26
+520,75029,Amaya Drive Station,18:16:00,18:23:36
+520,75036,Spring Street Station,18:23:00,18:23:36
+520,75089,Fifth Avenue Station,18:33:00,18:23:36
+520,75029,Amaya Drive Station,18:16:00,18:23:45
+520,75036,Spring Street Station,18:23:00,18:23:45
+520,75089,Fifth Avenue Station,18:33:00,18:23:45
+520,75029,Amaya Drive Station,18:16:00,18:23:55
+520,75036,Spring Street Station,18:23:00,18:23:55
+520,75089,Fifth Avenue Station,18:33:00,18:23:55
+520,75029,Amaya Drive Station,18:16:00,18:24:04
+520,75036,Spring Street Station,18:23:00,18:24:05
+520,75089,Fifth Avenue Station,18:33:00,18:24:05
+520,75029,Amaya Drive Station,18:16:00,18:24:14
+520,75036,Spring Street Station,18:23:00,18:24:14
+520,75089,Fifth Avenue Station,18:33:00,18:24:14
+520,75029,Amaya Drive Station,18:16:00,18:24:24
+520,75036,Spring Street Station,18:23:00,18:24:24
+520,75089,Fifth Avenue Station,18:33:00,18:24:24
+520,75029,Amaya Drive Station,18:16:00,18:24:33
+520,75036,Spring Street Station,18:23:00,18:24:33
+520,75089,Fifth Avenue Station,18:33:00,18:24:33
+520,75029,Amaya Drive Station,18:16:00,18:24:42
+520,75036,Spring Street Station,18:23:00,18:24:43
+520,75089,Fifth Avenue Station,18:33:00,18:24:43
+510,75014,24th Street Station,18:25:00,18:24:52
+510,75006,Palm Avenue Station,18:23:00,18:24:52
+510,75106,Pacific Fleet Station,18:24:00,18:24:52
+520,75029,Amaya Drive Station,18:16:00,18:24:52
+520,75089,Fifth Avenue Station,18:33:00,18:24:52
+520,75103,12th & Imperial Station,18:26:00,18:24:52
+520,75075,25th & Commercial St Station,18:23:00,18:24:52
+530,75055,Fenton Parkway Station,18:20:00,18:24:52
+530,75096,Convention Center Station,18:24:00,18:24:52
+530,75033,70th Street Station,18:24:00,18:24:53
+510,75014,24th Street Station,18:25:00,18:25:01
+510,75006,Palm Avenue Station,18:23:00,18:25:02
+510,75106,Pacific Fleet Station,18:24:00,18:25:02
+520,75029,Amaya Drive Station,18:16:00,18:25:02
+520,75089,Fifth Avenue Station,18:33:00,18:25:02
+520,75103,12th & Imperial Station,18:26:00,18:25:02
+520,75075,25th & Commercial St Station,18:23:00,18:25:02
+530,75055,Fenton Parkway Station,18:20:00,18:25:02
+530,75096,Convention Center Station,18:24:00,18:25:02
+530,75033,70th Street Station,18:24:00,18:25:02
+510,75014,24th Street Station,18:25:00,18:25:11
+510,75006,Palm Avenue Station,18:23:00,18:25:11
+510,75106,Pacific Fleet Station,18:24:00,18:25:11
+520,75029,Amaya Drive Station,18:16:00,18:25:12
+520,75089,Fifth Avenue Station,18:33:00,18:25:12
+520,75103,12th & Imperial Station,18:26:00,18:25:12
+520,75075,25th & Commercial St Station,18:23:00,18:25:12
+530,75055,Fenton Parkway Station,18:20:00,18:25:12
+530,75096,Convention Center Station,18:24:00,18:25:12
+530,75033,70th Street Station,18:24:00,18:25:12
+510,75014,24th Street Station,18:25:00,18:25:21
+510,75006,Palm Avenue Station,18:23:00,18:25:21
+510,75106,Pacific Fleet Station,18:24:00,18:25:21
+520,75029,Amaya Drive Station,18:16:00,18:25:21
+520,75089,Fifth Avenue Station,18:33:00,18:25:22
+520,75103,12th & Imperial Station,18:26:00,18:25:22
+520,75075,25th & Commercial St Station,18:23:00,18:25:22
+530,75055,Fenton Parkway Station,18:20:00,18:25:22
+530,75096,Convention Center Station,18:24:00,18:25:22
+530,75033,70th Street Station,18:24:00,18:25:22
+510,75014,24th Street Station,18:25:00,18:25:31
+510,75006,Palm Avenue Station,18:23:00,18:25:31
+510,75106,Pacific Fleet Station,18:24:00,18:25:31
+520,75029,Amaya Drive Station,18:16:00,18:25:31
+520,75089,Fifth Avenue Station,18:33:00,18:25:31
+520,75103,12th & Imperial Station,18:26:00,18:25:31
+520,75075,25th & Commercial St Station,18:23:00,18:25:31
+530,75055,Fenton Parkway Station,18:20:00,18:25:32
+530,75096,Convention Center Station,18:24:00,18:25:32
+530,75033,70th Street Station,18:24:00,18:25:32
+510,75014,24th Street Station,18:25:00,18:25:41
+510,75006,Palm Avenue Station,18:23:00,18:25:41
+510,75106,Pacific Fleet Station,18:24:00,18:25:41
+520,75089,Fifth Avenue Station,18:33:00,18:25:41
+520,75103,12th & Imperial Station,18:26:00,18:25:41
+520,75075,25th & Commercial St Station,18:23:00,18:25:41
+530,75055,Fenton Parkway Station,18:20:00,18:25:41
+530,75096,Convention Center Station,18:24:00,18:25:41
+530,75033,70th Street Station,18:24:00,18:25:41
+510,75014,24th Street Station,18:25:00,18:25:50
+510,75006,Palm Avenue Station,18:23:00,18:25:50
+510,75106,Pacific Fleet Station,18:24:00,18:25:51
+520,75089,Fifth Avenue Station,18:33:00,18:25:51
+520,75103,12th & Imperial Station,18:26:00,18:25:51
+520,75075,25th & Commercial St Station,18:23:00,18:25:51
+530,75055,Fenton Parkway Station,18:20:00,18:25:51
+530,75096,Convention Center Station,18:24:00,18:25:51
+530,75033,70th Street Station,18:24:00,18:25:51

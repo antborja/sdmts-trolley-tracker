@@ -32,6 +32,7 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict
     trolley_coord = [lat, lon]
     closest_stop_name = ""
     closest_stop_distance = 1000000
+    closest_stop_id = 0
 
     # Each stop_id has a unique linear journey, thus the closest station will always be on that route
     for row in trips_df.itertuples():
@@ -41,6 +42,7 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict
         if (d < closest_stop_distance):
             closest_stop_distance = d
             closest_stop_name = row.stop_name
+            closest_stop_id = row.stop_id
 
         if (d < 120):
             print(f"ROUTE {route_id} - Arrived at station: {row.stop_name} ({row.stop_id}), Expected {row.arrival_time}")
@@ -53,7 +55,7 @@ def closest_station(trip_id: int, lat: float, lon: float, route_id: int) -> dict
 
             return info
 
-    print(f"ROUTE {route_id} - None found. Closest stop: {closest_stop_name} ({closest_stop_distance}m)")
+    print(f"ROUTE {route_id} - None found. Closest stop: {closest_stop_name} ({closest_stop_id}), {closest_stop_distance}m")
     return {}
 
         

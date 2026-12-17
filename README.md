@@ -63,7 +63,7 @@ The program iterates through each trolley entity, finds the closest station, and
 
 The program should be hosted on a server, which will send data in JSON format to an ESP32. The data should give instructions to turn an LED on or off.
 
-## II. The PCB
+## II. The PCB (KiCad and Arduino)
 
 The PCB is only a schematic as of 12/16/2026, since additional information is needed about the power rating for each component.
 

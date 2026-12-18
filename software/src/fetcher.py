@@ -28,3 +28,5 @@ def fetch_realtime_feed(key: str) -> bytes:
     if (DEBUG): print("Fetching complete.")
     
     return response.content
+
+# requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='realtime.sdmts.com', port=443): Max retries exceeded with url: /api/api/gtfs_realtime/vehicle-positions-for-agency/MTS.pb?key=API_KEY (Caused by ConnectTimeoutError(<HTTPSConnection(host='realtime.sdmts.com', port=443) at 0x1c7862de990>, 'Connection to realtime.sdmts.com timed out. (connect timeout=None)'))

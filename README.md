@@ -12,7 +12,7 @@ The SDMTS Trolley Tracker Board is an in-progress PCB design that tracks the sta
 
 ### Objective
 
-The objective is to create a PCB board that connects to the OneBusAway RESTful API, runs computations to determine the proximity of each trolley to nearby stations, and illuminates a station's LED (located on the board) once a trolley is within a 100m radius of the station.
+The objective is to create a PCB that connects to the OneBusAway RESTful API, runs computations to determine the proximity of each trolley to nearby stations, and illuminates a station's LED (located on the board) once a trolley is within a 200 meter radius of the station.
 
 ## I. The Live Data (Python)
 
@@ -75,6 +75,8 @@ The PCB is only a schematic as of 12/16/2026, since additional information is ne
 The ESP32 is the most popular choice for LED projects such as this one. It operates on a 5V power supply, can use GET to retrieve data via WiFi, and has the logical capabilities to turn on plenty of LEDs. The WS2812b LEDs, though, operate on VDD=5V (on average), and draw 0.7*VDD (3.5V for VDD=5V). The ESP32 GPIOs can only operate on 3.3V logic, thus the SN74AHCT125N shifts the 3.3V up to 5V.
 
 ### b. The Schematic
+
+
 
 ### c. The PCB Layout and Design
 
